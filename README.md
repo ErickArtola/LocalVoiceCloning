@@ -23,7 +23,7 @@ Built on [Coqui XTTS-v2](https://github.com/coqui-ai/TTS), the app accepts a sho
 
 ## Screenshots
 
-> _Add a screenshot of the GUI here once you have one._
+![Local Voice Clone Studio](app_img.png)
 
 ---
 
