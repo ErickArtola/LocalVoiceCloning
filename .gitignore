@@ -1,0 +1,50 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── pyenv ────────────────────────────────────────────────────────────────────
+# Keep .python-version (it tells collaborators which Python to use)
+
+# ── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+._*
+
+# ── Audio files (voice samples & generated output) ───────────────────────────
+# Don't publish personal voice recordings or generated MP3s.
+# Add your own voice sample as my_voice.wav (not tracked).
+*.wav
+*.mp3
+
+# ── Text input files ─────────────────────────────────────────────────────────
+test.txt
+test copy.txt
+
+# ── Generated / temp dirs ────────────────────────────────────────────────────
+long_test/
+temp_chunks/
+_tmp_chunks/
+outputs/
+
+# ── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Logs & misc ──────────────────────────────────────────────────────────────
+*.log
+concat_list.txt
+_concat_list.txt
